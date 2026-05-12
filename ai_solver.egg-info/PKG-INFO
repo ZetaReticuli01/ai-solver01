@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: ai-solver
+Version: 0.1
+Requires-Dist: groq
+Dynamic: requires-dist

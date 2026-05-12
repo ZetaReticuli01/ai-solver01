@@ -1,0 +1,11 @@
+setup.py
+ai_solver/__init__.py
+ai_solver/cli.py
+ai_solver/config.py
+ai_solver/core.py
+ai_solver.egg-info/PKG-INFO
+ai_solver.egg-info/SOURCES.txt
+ai_solver.egg-info/dependency_links.txt
+ai_solver.egg-info/entry_points.txt
+ai_solver.egg-info/requires.txt
+ai_solver.egg-info/top_level.txt

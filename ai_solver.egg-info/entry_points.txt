@@ -1,0 +1,2 @@
+[console_scripts]
+ai-solver = ai_solver.cli:run
